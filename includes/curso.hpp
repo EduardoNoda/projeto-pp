@@ -12,8 +12,9 @@ class Curso {
 public:
     Curso(uint32_t id, const string& nome_do_curso) 
     : id(id), nome_do_curso(nome_do_curso) {}
-    uint32_t getId() const { return id; }
-    string getNomeDoCurso() const { return nome_do_curso; }
+    uint32_t getId() const;
+    void exibirProfessores() const; //tem que ve isso aqui
+    string getNomeDoCurso() const;
 };
 
 #endif

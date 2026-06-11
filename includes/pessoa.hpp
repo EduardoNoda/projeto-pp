@@ -27,7 +27,7 @@ public:
         if (!temNum || !temLetra) throw invalid_argument("Senha nao tem pelo menos uma letra ou pelo menos um numero.");
     }
 
-    uint32_t getId() const { return id; }
+    uint32_t getId() const;
 
     virtual void exibirPerfil() = 0;
 
